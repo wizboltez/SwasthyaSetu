@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Maternalink",
+    "slug": "maternalink",
+    "scheme": "maternalink",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": [
+      "expo-font",
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.pranav_165.maternalink",
+      "newArchEnabled": false,
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "ios": {
+      "newArchEnabled": false
+    }
+  }
+}
